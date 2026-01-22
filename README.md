@@ -9,7 +9,7 @@ Aprender e praticar os fundamentos da linguagem JavaScript, especialmente para a
 - Variáveis e tipos de dados
 - Estruturas condicionais
 - Lógica de programação
-- Scripts simples para navegador
+- Scripts simples para navegador.
 
 ## Tecnologias utilizadas
 - JavaScript
